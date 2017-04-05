@@ -20,11 +20,14 @@ insert into timeframes (startDate, endDate) value ('2017-04-03', '2017-04-04');
 And create a 'select'-statement for find overlapping timeframes:
 ```sql
 SELECT distinct * FROM timeframes as i
- where 
- (((i.startDate <= '2017-04-04' and i.endDate >= '2017-04-04' ) 
- or (i.startDate <= '2017-04-04' and i.endDate >= '2017-04-04')) 
- or ((i.startDate >= '2017-04-04' and i.startDate <= '2017-04-04') 
-	or (i.endDate >= '2017-04-04' and i.endDate <= '2017-04-04')));
+ where
+ (
+ ((i.startDate <= '2017-04-04' and i.endDate >= '2017-04-04' ) 
+	or (i.startDate <= '2017-04-04' and i.endDate >= '2017-04-04')) 
+	or 
+    ((i.startDate >= '2017-04-04' and i.startDate <= '2017-04-04') 
+		or (i.endDate >= '2017-04-04' and i.endDate <= '2017-04-04'))
+        );
 ```
 
 The result is as follows:
