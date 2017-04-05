@@ -1,4 +1,4 @@
-In this small lesson we will create a table timeframes with two date fields. Than we will create some test data to overlapping entries.
+In this small blog where we will create a table timeframes with two date fields. Than we will create some test data to overlapping entries.
 
 So lets create a table:
 ```sql
