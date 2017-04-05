@@ -18,6 +18,7 @@ insert into timeframes (startDate, endDate) value ('2017-04-04', '2017-04-05');
 insert into timeframes (startDate, endDate) value ('2017-04-03', '2017-04-04');
 ```
 And create a 'select'-statement for find overlapping timeframes:
+Note: the variables are for mysql database.
 ```sql
 SET @start='2017-04-04', @end='2017-04-04';
 SELECT distinct * FROM timeframes as i
