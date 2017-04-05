@@ -28,3 +28,10 @@ SELECT distinct * FROM timeframes as i
 ```
 
 The result is as follows:
+```
+startDate | endDate
+2017-04-03|2017-04-11
+2017-04-04|2017-04-04
+2017-04-04|2017-04-05
+2017-04-03|2017-04-04
+```
